@@ -3,7 +3,7 @@
 > **Collect. Verify. Correct.**
 > I collect data, verify it against the source, and correct what doesn't match.
 
-크리스마스를 테마로 만든 포트폴리오 페이지입니다!
+X-mas theme portfolio page
 
 👉 [바로 가기](https://geun-ni.github.io/Pf-page/)
 
