@@ -3,7 +3,7 @@
 > **Collect. Verify. Correct.**
 > I collect data, verify it against the source, and correct what doesn't match.
 
-X-mas theme portfolio page
+현업 4년의 경험에서 AI를 활용한 문제 해결로 이어지는 과정을 담은 포트폴리오입니다.
 
 👉 [바로 가기](https://geun-ni.github.io/Pf-page/)
 
@@ -13,46 +13,43 @@ X-mas theme portfolio page
 
 | 섹션 | 내용 |
 |---|---|
-| **CVC** | 한 줄 소개와 관심 분야 (백엔드 · 데이터 · DB · 클라우드) |
-| **Troubleshooting** | 수행했던 프로젝트 기록입니다. "자세히 보기"를 눌러 상세 내용을 확인하세요! |
-| **Works** | 맡았던 역할과 Github |
-| **Main Prompt** | Geuni의 AI활용 원칙 5가지! Copy 버튼을 눌러 복사, 사용해보세요 🙂 |
-| **Others** | 대외활동 등 |
+| **첫 화면** | 2020.08부터의 실무·학교·프로젝트를 실제 기간 비율로 놓은 연대기 |
+| **업무 경력** | 에이플러스에셋에서 맡은 HR·총무, 자산·계약 업무 |
+| **프로젝트** | 맡았던 역할과 GitHub, 트러블슈팅 기록. 질문을 눌러 상세 내용을 확인하세요! |
+| **AI와 일하기** | Geuni의 AI활용 원칙 5가지! 복사 버튼을 눌러 사용해보세요 🙂 |
+| **활동** | 대외활동, 수업 프로젝트 |
 
 ---
 
 ### ♪ BGM 듣는 방법
 
-1. 화면 오른쪽 위, **`♪ BGM ↗`** 버튼을 눌러주세요.
+1. 화면 맨 아래, **`BGM 듣기 (Suno, 새 탭)`** 링크를 눌러주세요.
 2. Geuni가 직접 생성한 Suno의 곡 페이지가 열립니다.
-3. 픽셀, 크리스마스 테마를 반영하여 만든 곡입니다. bgm과 함께 사이트를 둘러보세요!
+3. 이전의 픽셀, 크리스마스 테마에 맞춰 만든 곡입니다. bgm과 함께 사이트를 둘러보세요!
 
 ---
 
 ### Easter egg
-- 고양이와 선물상자에서 이스터에그를 찾아보세요!
+- 고양이를 눌러보세요!
 
 ### Others
-- **🌙 다크 모드:** 별이 가득한 겨울 밤하늘
-- **☀️ 라이트 모드:** 구름 낀 겨울 아침
-- **🎄 트리와 전구:** 트리 장식과 헤더 아래 전구가 반짝반짝 빛나요!
-- **▲ TOP:** 맨 위로 가기
+- **🌙 다크 모드:** 화면 오른쪽 위의 버튼으로 전환합니다.
 
 ---
 
 ## 만든 방법
 
 - **구성:** HTML · CSS · JavaScript로 구현한 정적 사이트이며, Github로 배포함.
-- **그림:** 고양이, 트리, 선물 상자, 언덕, 구름은 직접 생성하였습니다.
-- **글꼴:** [Galmuri](https://github.com/quiple/galmuri)(픽셀 글꼴), [Pretendard](https://github.com/orioncactus/pretendard). 
+- **그림:** 고양이는 직접 생성하였습니다.
+- **글꼴:** [Pretendard](https://github.com/orioncactus/pretendard). 
 - **제작 도구:** Claude Code, Codex
 - **음악:** Suno
 
 ```
 Pf-page/
 ├── index.html   # 페이지 구조와 내용
-├── style.css    # 테마 색상, 픽셀 스타일, 모바일 대응
-├── theme.js     # 다크 모드, 복사 버튼, 고양이·선물 상자, 눈·전구 효과
+├── style.css    # 테마 색상, 연대기 레이아웃, 모바일 대응
+├── theme.js     # 다크 모드, 복사 버튼, 고양이
 └── robots.txt   # AI 학습용 크롤러 수집 거부
 ```
 
