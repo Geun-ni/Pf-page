@@ -70,11 +70,11 @@
           <details>
             <summary>자세히 보기</summary>
             <div class="detail-body">
-              <p>공고 23건의 원문을 DB 값과 일일이 대조하던 중, SRM에서 수집한 값이 순공사원가가 아닌 '경비'임을 발견했습니다. 컬럼을 분리해 스키마를 바로잡고, 기존 오적재 데이터를 전수 정정했습니다.</p>
+              <p>공고 23건의 원문을 DB 값과 일일이 대조하던 중, SRM에서 수집한 값이 순공사원가가 아닌 '경비'임을 발견했습니다. 컬럼을 분리해 스키마를 바로잡았으며, 현재 서비스 DB에는 잘못 저장된 값이 없습니다.</p>
               <ul>
                 <li><strong>원인 검증:</strong> 공사 공고문 15건의 원문과 대조해 <code>overHeadCostAmount</code> 값이 '경비' 항목과 일치함을 확인</li>
                 <li><strong>스키마 개선:</strong> <code>overhead_cost_amount</code> 컬럼을 신설하고, 확인 전까지 순공사원가 컬럼은 결측(NULL) 처리</li>
-                <li><strong>데이터 정정:</strong> 기존 DB 957건 중 오류 데이터 1건을 특정, 백업 후 일괄 정정 스크립트로 복구</li>
+                <li><strong>데이터 정정:</strong> 957건 중 오류 1건을 특정하고, DB 사본에서 정정 스크립트를 검증</li>
                 <li><a href="https://github.com/Geun-ni/Bidmate_AI/tree/HEAD/docs/devlog">검증 일지 ↗</a></li>
               </ul>
             </div>
@@ -117,26 +117,27 @@
           <details>
             <summary>자세히 보기</summary>
             <div class="detail-body">
-              <p>트래픽 급증 시 악성 공격과 화제성 유입을 AI가 판별하도록 설계했으나, 내부 모니터링 API 호출까지 공격으로 오탐하는 문제가 발생했습니다. 판별 대상 경로를 실제 외부 유입 엔드포인트로 제한해 오탐을 해결했습니다.</p>
+              <p>트래픽 급증 시 악성 공격과 화제성 유입을 AI가 판별하도록 설계했으나, 정상적인 모니터링 요청까지 공격으로 판단하는 문제를 발견했고, 팀에서 판별 기준을 다듬었습니다.</p>
               <ul>
-                <li><strong>도구 및 프롬프트 설계:</strong> Lambda 도구 8종과 Bedrock AgentCore 시스템 프롬프트 구현</li>
+                <li><strong>도구 및 프롬프트 설계:</strong> 팀 전체 17종 중 인프라 진단·트래픽 분석 Lambda 도구 8종과 Bedrock AgentCore 시스템 프롬프트 구현</li>
                 <li><strong>판별 규칙 고정:</strong> AI가 상황에 따라 보안 검사를 생략하지 않도록 '보안 판별 최우선' 규칙 명시</li>
                 <li><strong>스키마 정합성 확보:</strong> 반복되던 <code>Unknown tool</code> 오류를 해결하기 위해 Gateway Tool Schema와 Lambda 함수를 1:1로 매핑</li>
-                <li><a href="https://github.com/Geun-ni/AWS-tving-clone">AWS-tving-clone 저장소 ↗</a></li>
+                <li><a href="https://github.com/wogho/tving-clone-AIOps/blob/main/backend/routers/ops.py">팀 저장소의 도구 코드 ↗</a></li>
               </ul>
             </div>
           </details>
         </li>
         <li class="box">
           <span class="project-tag">Hy-Uni</span>
-          <h3>로그인해야 보이는 강의 목록은 어떻게 가져올까?</h3>
+          <h3>한 페이지씩 보이는 강의 목록은 어떻게 전부 가져올까?</h3>
           <details>
             <summary>자세히 보기</summary>
             <div class="detail-body">
-              <p>브라우저 개발자 도구로 정상 조회 요청의 헤더·파라미터 구조를 분석하고 Python 요청 스크립트로 재현했습니다.</p>
+              <p>브라우저 개발자 도구로 수강편람 조회 요청의 주소·파라미터 구조를 분석하고, TypeScript와 Puppeteer로 같은 요청을 페이지 단위로 반복했습니다.</p>
               <ul>
-                <li><strong>데이터 파이프라인 구축:</strong> 네트워크 트래픽 분석을 바탕으로 Python 수집 스크립트를 작성하고, 강의 테이블을 설계해 MySQL에 적재</li>
+                <li><strong>데이터 파이프라인 구축:</strong> 첫 조회 이후 20건씩 자동으로 이어 받아 JSON·xlsx로 저장하고, 강의 테이블을 설계해 MySQL에 적재</li>
                 <li><strong>성과:</strong> 2025 FORIF 해커톤 2위 </li>
+                <li><a href="https://github.com/Geun-ni/Hy-Uni/blob/5d38341/server/src/services/campus/timetable/hyu-course-crawler.ts">수집 코드 ↗</a></li>
                 <li><a href="https://github.com/Geun-ni/Hy-Uni">Hy-Uni 저장소 ↗</a></li>
               </ul>
             </div>
@@ -174,7 +175,7 @@
               <li>k6 부하 테스트</li>
               <li>팀원의 SecOps 도구(DoS 탐지·WAF 차단)와 통합</li>
             </ul>
-            <div class="links"><a href="https://github.com/Geun-ni/AWS-tving-clone">GitHub ↗</a><a href="https://github.com/Geun-ni/AWS-tving-clone#readme">README ↗</a></div>
+            <div class="links"><a href="https://github.com/wogho/tving-clone-AIOps">팀 GitHub ↗</a><a href="https://github.com/wogho/tving-clone-AIOps#readme">README ↗</a></div>
           </div>
         </li>
         <li class="box">
