@@ -1,7 +1,6 @@
 (() => {
   /* 테마 토글 */
   const sw = document.getElementById('theme-switch');
-  const label = sw.querySelector('.theme-label');
   const sys = matchMedia('(prefers-color-scheme: dark)');
   let pref = null;
   try { pref = localStorage.getItem('geun-ni-pf-page-theme'); } catch (e) {}
@@ -10,7 +9,6 @@
     const dark = (pref ?? attr ?? (sys.matches ? 'dark' : 'light')) === 'dark';
     if (pref) document.documentElement.dataset.theme = pref;
     sw.setAttribute('aria-checked', String(dark));
-    label.textContent = dark ? '다크 모드' : '라이트 모드';
   }
   sw.addEventListener('click', () => {
     pref = sw.getAttribute('aria-checked') === 'true' ? 'light' : 'dark';
@@ -42,7 +40,6 @@
   /* Main Prompt 복사 버튼 */
   const live = document.getElementById('copy-live');
   for (const li of document.querySelectorAll('.habits > li')) {
-    const summary = li.querySelector('summary');
     const prompt = li.querySelector('.prompt-line');
     const num = li.querySelector('.habit-num').textContent;
     const btn = document.createElement('button');
@@ -50,10 +47,8 @@
     btn.className = 'copy-btn';
     btn.textContent = 'COPY';
     btn.setAttribute('aria-label', num + '번 프롬프트 복사');
-    summary.insertBefore(btn, summary.lastChild.nextSibling);
-    btn.addEventListener('click', async (e) => {
-      e.preventDefault();
-      e.stopPropagation();
+    li.appendChild(btn);
+    btn.addEventListener('click', async () => {
       const text = prompt.textContent.trim();
       try {
         await navigator.clipboard.writeText(text);
@@ -65,6 +60,7 @@
         const range = document.createRange();
         range.selectNodeContents(prompt);
         const sel = getSelection(); sel.removeAllRanges(); sel.addRange(range);
+        btn.textContent = '직접 복사';
         live.textContent = '자동 복사가 막혀 있어요. 선택된 문장을 직접 복사해 주세요.';
       }
       setTimeout(() => { btn.textContent = 'COPY'; btn.classList.remove('done'); }, 1600);
