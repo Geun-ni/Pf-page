@@ -3,75 +3,91 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="한양대학교 정보공학 이정근(Geuni)의 백엔드·데이터 포트폴리오입니다.">
+  <meta name="description" content="현업 4년의 실무 경험과 정보공학을 바탕으로 AI를 활용해 문제를 해결하는 이정근(Geuni)의 포트폴리오입니다.">
   <meta name="robots" content="noai, noimageai">
-  <title>Geun's Portfolio</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Cpath fill='%231f6b45' d='M3 3h5v5H3z'/%3E%3Cpath fill='%23b3302d' d='M1 1h5v5H1z'/%3E%3C/svg%3E">
+  <title>이정근(Geuni) 포트폴리오</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Crect width='8' height='8' rx='1' fill='%23141414'/%3E%3Cpath fill='%23f3f5f4' d='M2 1h5v6H2z'/%3E%3Cpath fill='%23f2b705' d='M7 2h1v2H7z'/%3E%3C/svg%3E">
   <script>try{var p=localStorage.getItem('geun-ni-pf-page-theme');if(p)document.documentElement.dataset.theme=p}catch(e){}</script>
   <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@2.40.3/dist/galmuri.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&display=swap">
-  <link rel="stylesheet" href="style.css?v=12">
-  <script src="theme.js?v=7" defer></script>
+  <link rel="stylesheet" href="style.css?v=14">
+  <script src="theme.js?v=9" defer></script>
 </head>
 <body>
-<a class="skip" href="#top">본문 바로가기</a>
+<a class="skip" href="#main">본문 바로가기</a>
 
-
-<header class="site-header" id="page-top">
-  <div class="wrap header-inner">
-    <a class="wordmark" href="#page-top">Geuni<span>.</span></a>
-    <div class="header-tools">
-    <a class="bgm" href="https://suno.com/s/BUUSTL8tAWgf7xvu" target="_blank" rel="noopener" aria-label="배경 음악 듣기 (Suno, 새 탭)">
-      <svg class="sprite" width="14" height="16" viewBox="0 0 7 8" aria-hidden="true"><rect x="3" y="0" width="1" height="6" fill="currentColor"/><rect x="4" y="0" width="2" height="1" fill="currentColor"/><rect x="5" y="1" width="2" height="1" fill="currentColor"/><rect x="1" y="5" width="3" height="3" fill="currentColor"/></svg>
-      <span lang="en">BGM</span><span aria-hidden="true">↗</span>
-    </a>
-    <button class="theme" type="button" role="switch" aria-checked="false" aria-label="다크 모드" id="theme-switch">
-      <span class="theme-label" aria-hidden="true">다크 모드</span><span class="track" aria-hidden="true"></span>
-    </button>
-    </div>
-  </div>
-  <div class="lights" aria-hidden="true"><canvas id="lights"></canvas></div>
+<header class="top">
+  <p>이정근(Geuni) · 한양대학교 산업융합학부 정보공학</p>
+  <button class="theme" type="button" role="switch" aria-checked="false" id="theme-switch">다크 모드</button>
 </header>
+<nav class="nav" aria-label="항목">
+  <a href="#career">업무 경력</a>
+  <a href="#projects">프로젝트</a>
+  <a href="#ai">AI와 일하기</a>
+  <a href="#others">활동</a>
+  <a href="https://github.com/Geun-ni">GitHub <span aria-hidden="true">↗</span></a>
+</nav>
 
-<main id="top" tabindex="-1">
-  <section class="hero" aria-labelledby="intro">
-    <canvas class="snowfall" id="snowfall" aria-hidden="true"></canvas>
-    <div class="wrap hero-inner">
-      <p class="hello">Merry Christmas!</p>
-      <h1 id="intro" lang="en" aria-label="CVC: Collect, Verify, Correct">CVC</h1>
-      <p class="tagline" lang="en">I <strong>collect</strong> data, <strong>verify</strong> it against the source, <br>and <strong>correct</strong> what doesn't match.</p>
-      <p class="intro"><span>한양대학교 산업융합학부 정보공학</span><span class="skills-line">백엔드 · 데이터 · DB · 클라우드</span></p>
-      <div class="hero-actions">
-        <a class="cta" href="#questions">Geuni가 고민한 문제 보기 <span aria-hidden="true">↓</span></a>
-        <a class="quiet-link" href="https://github.com/Geun-ni">GitHub ↗</a>
-      </div>
-    </div>
-    <div class="scene">
-      <div class="ground" aria-hidden="true"></div>
-      <div class="cat-route">
-        <button class="cat" id="cat" type="button" aria-label="고양이 점프시키기">
-          <span class="cat-hint" id="cat-hint" aria-hidden="true">JUMP!</span>
-          <span class="cat-jump"><span class="cat-flip" id="cat-flip"><span class="cat-alert" aria-hidden="true">!</span></span></span>
+<main id="main" tabindex="-1">
+    <section class="cover" aria-labelledby="intro">
+      <h1 id="intro">현업을 이해하고,<br>AI로 문제를 푸는 사람.</h1>
+      <p class="actions"><a class="cta" href="#projects">프로젝트 근거 보기 <span aria-hidden="true">↓</span></a><span class="lead">현업 4년의 대조와 개선을, 지금은 AI와 함께 시스템으로 만듭니다.</span></p>
+
+      <div class="timeline" role="group" aria-label="2020년 8월부터 2026년 12월까지의 연대기">
+        <p class="years" aria-hidden="true"><span style="--a:5">2021</span><span style="--a:17">2022</span><span style="--a:29">2023</span><span style="--a:41">2024</span><span style="--a:53">2025</span><span style="--a:65">2026</span></p>
+        <button class="cat" type="button" aria-label="고양이 점프시키기">
+          <svg viewBox="0 0 100 80" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" d="M14 70C0 66 2 44 8 34"/>
+            <path fill="currentColor" d="M12 76C2 60 8 40 24 38c8-1 14 2 20 2V14l12 11h12L80 14v30c0 8-4 12-10 14l4 18H62l-4-14H38l-2 14z"/>
+            <g class="eyes"><circle cx="57" cy="38" r="3.5"/><circle cx="71" cy="38" r="3.5"/></g>
+          </svg>
         </button>
+        <p class="lane" id="lane1">실무</p>
+        <ul class="track work-lane" aria-labelledby="lane1">
+          <li class="bar-work" style="--a:0;--b:48"><a href="#career"><span class="what"><strong>에이플러스에셋 어드바이저</strong> <span>HR·총무, 자산·계약 · 2020.08–2024.07</span></span><span class="bar" aria-hidden="true"></span></a></li>
+        </ul>
+        <p class="lane" id="lane2">학교</p>
+        <ul class="track school-lane" aria-labelledby="lane2">
+          <li class="bar-lead" style="--a:43;--b:77"><div><span class="what"><strong>한양대학교 산업융합학부 정보공학</strong> <span>2024.03 입학 · 재학 중 (2028.02 졸업 예정)</span></span><span class="bar" aria-hidden="true"></span></div></li>
+        </ul>
+        <ul class="track school-lane" aria-labelledby="lane2">
+          <li class="bar-plan" style="--a:55;--b:66"><a href="#others"><span class="what"><strong>시나브로 기획팀</strong> <span>2025.03–2026.02</span></span><span class="bar" aria-hidden="true"></span></a></li>
+          <li class="bar-lead" style="--a:66;--b:77"><a href="#others"><span class="what"><strong>시나브로 팀장</strong> <span>2026.02–현재</span></span><span class="bar" aria-hidden="true"></span></a></li>
+        </ul>
+        <ul class="track project-lane" aria-labelledby="lane2">
+          <li class="bar-plan" style="--a:61;--b:65"><a href="#others"><span class="what"><strong>FORIF</strong> <span>2025.09–2025.12</span></span><span class="bar" aria-hidden="true"></span></a></li>
+          <li class="bar-plan" style="--a:73;--b:77"><a href="#others"><span class="what"><strong>FORIF</strong> <span>2026.09–2026.12</span></span><span class="bar" aria-hidden="true"></span></a></li>
+        </ul>
+        <p class="lane" id="lane3">프로젝트</p>
+        <ul class="track project-lane" aria-labelledby="lane3">
+          <li class="bar-project" style="--a:61;--b:65"><a href="#p-hy"><span class="what"><strong>Hy-Uni</strong> <span>강의 데이터 수집 · 2025 2학기</span></span><span class="bar" aria-hidden="true"></span></a></li>
+          <li class="bar-project" style="--a:72;--b:73"><a href="#p-tving"><span class="what"><strong>TVING AIOps</strong> <span>진단 도구 · 2026.08</span></span><span class="bar" aria-hidden="true"></span></a></li>
+          <li class="bar-project" style="--a:75;--b:77"><a href="#p-bid"><span class="what"><strong>Bidmate_AI</strong> <span>입찰공고 수집·조회 · 2026.11–진행 중</span></span><span class="bar" aria-hidden="true"></span></a></li>
+        </ul>
       </div>
-      <div class="gifts" id="gifts"><span class="gift-msg" id="gift-msg" aria-hidden="true"></span></div>
-      <div class="tree" id="tree" aria-hidden="true"></div>
-    </div>
-  </section>
+    </section>
 
-  <section id="questions" class="block" aria-labelledby="questions-title">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="questions-title" lang="en">Troubleshooting</h2>
+    <section id="career" aria-labelledby="career-title">
+      <h2 id="career-title">업무 경력</h2>
+      <p class="role"><strong>에이플러스에셋 · 어드바이저</strong><span>2020.08.10 – 2024.07.31</span></p>
+      <div class="work">
+        <h3>HR 및 총무 운영</h3>
+        <ul><li>임직원 복리후생 제도 운영 및 리조트·골프 회원권 관리</li><li>채용 면접 지원</li><li>임원 의전 및 내외빈 응대</li><li>주주총회 등 주요 기업 행사 운영 관리</li></ul>
+        <h3>데이터 기반 자산 및 계약 관리</h3>
+        <ul><li>전국 사업장 임대차 계약 및 리스·렌탈 자산 관리</li><li>지점 규모와 영업이익을 검토하여 장비 지원 종류 및 수량 결정, 계약 진행</li><li>Excel로 계약 변경사항을 관리하고 월별 청구 내역과 대조하여 오류 검증</li></ul>
+        <h3>업무 프로세스 개선</h3>
+        <ul><li>업체와 협의하여 청구서 수령 일정을 5일 앞당겨 청구 오류 발생 시 결재 지연 예방</li></ul>
       </div>
-      <ul class="questions" role="list">
-        <li class="box">
-          <span class="project-tag">Bidmate_AI</span>
-          <h3>경비가 왜 순공사원가 칸에 들어가 있을까?</h3>
-          <details>
-            <summary>자세히 보기</summary>
-            <div class="detail-body">
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">프로젝트</h2>
+      <article class="project" aria-labelledby="p-bid">
+        <div class="project-head"><h3 id="p-bid">Bidmate_AI</h3><p>2026.11 – 진행 중 · 4인</p></div>
+        <ul class="duties"><li>공고 수집 (한전 Open API + SRM 보완)</li><li>DB 설계 (SQLite 테이블 26개)</li><li>공고 조회 API (<code>/api/notices</code>)</li><li>HWP·HWPX·PDF 공고문 본문 추출</li></ul>
+        <p class="links"><a href="https://github.com/Geun-ni/Bidmate_AI">GitHub <span aria-hidden="true">↗</span></a><a href="https://github.com/Geun-ni/Bidmate_AI#readme">README <span aria-hidden="true">↗</span></a><a href="https://github.com/Geun-ni/Bidmate_AI/pull/21">공고 API PR <span aria-hidden="true">↗</span></a></p>
+          <details class="case">
+            <summary><h4>경비가 왜 순공사원가 칸에 들어가 있을까?</h4></summary>
+            <div class="case-body">
               <p>공고 23건의 원문을 DB 값과 일일이 대조하던 중, SRM에서 수집한 값이 순공사원가가 아닌 '경비'임을 발견했습니다. 컬럼을 분리해 스키마를 바로잡았으며, 현재 서비스 DB에는 잘못 저장된 값이 없습니다.</p>
               <ul>
                 <li><strong>원인 검증:</strong> 공사 공고문 15건의 원문과 대조해 <code>overHeadCostAmount</code> 값이 '경비' 항목과 일치함을 확인</li>
@@ -81,13 +97,9 @@
               </ul>
             </div>
           </details>
-        </li>
-        <li class="box">
-          <span class="project-tag">Bidmate_AI</span>
-          <h3>수집이 중간에 끊기면 처음부터 다시 해야 할까?</h3>
-          <details>
-            <summary>자세히 보기</summary>
-            <div class="detail-body">
+          <details class="case">
+            <summary><h4>수집이 중간에 끊기면 처음부터 다시 해야 할까?</h4></summary>
+            <div class="case-body">
               <p>트래픽 집중 시 SRM 요청이 공고 16건 내외에서 차단되는 현상이 발생했습니다. 수집 단위를 1건씩 즉시 커밋하도록 변경하고, 중단 지점부터 재개하는 체크포인트 로직을 구현했습니다.</p>
               <ul>
                 <li><strong>단위 저장 및 재개:</strong> 공고 1건 상세 수집 완료 시마다 DB에 즉시 커밋하며, 재실행 시 미완료 공고만 선별 수집</li>
@@ -97,13 +109,9 @@
               </ul>
             </div>
           </details>
-        </li>
-        <li class="box">
-          <span class="project-tag">Bidmate_AI</span>
-          <h3>정정된 공고는 어떻게 알아챌까?</h3>
-          <details>
-            <summary>자세히 보기</summary>
-            <div class="detail-body">
+          <details class="case">
+            <summary><h4>정정된 공고는 어떻게 알아챌까?</h4></summary>
+            <div class="case-body">
               <p>공식 API에 '수정 시각' 필터가 없어 원본 데이터를 별도 저장한 뒤 신규 수집본과 비교하는 방식으로 변경 이력을 추적했습니다. API만으로 감지할 수 없는 본문 수정의 한계는 별도 옵션과 문서화로 보완했습니다.</p>
               <ul>
                 <li><strong>변경 감지 로직:</strong> 저장된 <code>api_raw</code> 원본과 대조해 신규·정정(첨부 변경)·기본정보 갱신으로 분류하고 정정 공고만 재수집</li>
@@ -112,13 +120,14 @@
               </ul>
             </div>
           </details>
-        </li>
-        <li class="box">
-          <span class="project-tag">TVING Clone × AIOps</span>
-          <h3>모니터링 요청까지 공격이라고?</h3>
-          <details>
-            <summary>자세히 보기</summary>
-            <div class="detail-body">
+      </article>
+      <article class="project" aria-labelledby="p-tving">
+        <div class="project-head"><h3 id="p-tving">TVING Clone × AIOps</h3><p>2026.08 · AI 클라우드 엔지니어 부트캠프 · 3인</p></div>
+        <ul class="duties"><li>AWS 배포 (RDS · ECS Fargate · ALB · S3+CloudFront)</li><li>Lambda 도구 8종 설계 (EC2·S3·CloudWatch 조회, 콘텐츠 트래픽 집계·화제성 진단·조치 추천, 콘텐츠 정보 조회)</li><li>Bedrock AgentCore 시스템 프롬프트 설계</li><li>k6 부하 테스트</li><li>팀원의 SecOps 도구(DoS 탐지·WAF 차단)와 통합</li></ul>
+        <p class="links"><a href="https://github.com/wogho/tving-clone-AIOps">팀 GitHub <span aria-hidden="true">↗</span></a><a href="https://github.com/wogho/tving-clone-AIOps#readme">README <span aria-hidden="true">↗</span></a></p>
+          <details class="case">
+            <summary><h4>모니터링 요청까지 공격이라고?</h4></summary>
+            <div class="case-body">
               <p>트래픽 급증 시 악성 공격과 화제성 유입을 AI가 판별하도록 설계했으나, 정상적인 모니터링 요청까지 공격으로 판단하는 문제를 발견했고, 팀에서 판별 기준을 다듬었습니다.</p>
               <ul>
                 <li><strong>도구 및 프롬프트 설계:</strong> 팀 전체 17종 중 인프라 진단·트래픽 분석 Lambda 도구 8종과 Bedrock AgentCore 시스템 프롬프트 구현</li>
@@ -128,13 +137,14 @@
               </ul>
             </div>
           </details>
-        </li>
-        <li class="box">
-          <span class="project-tag">Hy-Uni</span>
-          <h3>한 페이지씩 보이는 강의 목록은 어떻게 전부 가져올까?</h3>
-          <details>
-            <summary>자세히 보기</summary>
-            <div class="detail-body">
+      </article>
+      <article class="project" aria-labelledby="p-hy">
+        <div class="project-head"><h3 id="p-hy">Hy-Uni</h3><p>2025 2학기 · FORIF</p></div>
+        <ul class="duties"><li>포털 네트워크 트래픽 분석</li><li>동적 크롤링 스크립트 작성</li><li>강의 테이블 스키마 설계 및 데이터 적재</li></ul>
+        <p class="links"><a href="https://github.com/Geun-ni/Hy-Uni">GitHub <span aria-hidden="true">↗</span></a><a href="https://github.com/Geun-ni/Hy-Uni#readme">README <span aria-hidden="true">↗</span></a></p>
+          <details class="case">
+            <summary><h4>한 페이지씩 보이는 강의 목록은 어떻게 전부 가져올까?</h4></summary>
+            <div class="case-body">
               <p>브라우저 개발자 도구로 수강편람 조회 요청의 주소·파라미터 구조를 분석하고, TypeScript와 Puppeteer로 같은 요청을 페이지 단위로 반복했습니다.</p>
               <ul>
                 <li><strong>데이터 파이프라인 구축:</strong> 첫 조회 이후 20건씩 자동으로 이어 받아 JSON·xlsx로 저장하고, 강의 테이블을 설계해 MySQL에 적재</li>
@@ -144,136 +154,68 @@
               </ul>
             </div>
           </details>
-        </li>
-      </ul>
-    </div>
-  </section>
+      </article>
+    </section>
 
-  <section class="block" aria-labelledby="made-title">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="made-title" lang="en">Works</h2>
-      </div>
-      <ul class="made" role="list">
-        <li class="box">
-          <div class="name"><b>Bidmate_AI</b><span>2026.11 – 진행 중<br>4인</span></div>
-          <div>
-            <ul class="duties">
-              <li>공고 수집 (한전 Open API + SRM 보완)</li>
-              <li>DB 설계 (SQLite 테이블 26개)</li>
-              <li>공고 조회 API (<code>/api/notices</code>)</li>
-              <li>HWP·HWPX·PDF 공고문 본문 추출</li>
-            </ul>
-            <div class="links"><a href="https://github.com/Geun-ni/Bidmate_AI">GitHub ↗</a><a href="https://github.com/Geun-ni/Bidmate_AI#readme">README ↗</a><a href="https://github.com/Geun-ni/Bidmate_AI/pull/21">공고 API PR ↗</a></div>
-          </div>
-        </li>
-        <li class="box">
-          <div class="name"><b>TVING Clone × AIOps</b><span>2026.08<br>AI 클라우드 엔지니어 부트캠프<br>3인</span></div>
-          <div>
-            <ul class="duties">
-              <li>AWS 배포 (RDS · ECS Fargate · ALB · S3+CloudFront)</li>
-              <li>Lambda 도구 8종 설계 (EC2·S3·CloudWatch 조회, 콘텐츠 트래픽 집계·화제성 진단·조치 추천, 콘텐츠 정보 조회)</li>
-              <li>Bedrock AgentCore 시스템 프롬프트 설계</li>
-              <li>k6 부하 테스트</li>
-              <li>팀원의 SecOps 도구(DoS 탐지·WAF 차단)와 통합</li>
-            </ul>
-            <div class="links"><a href="https://github.com/wogho/tving-clone-AIOps">팀 GitHub ↗</a><a href="https://github.com/wogho/tving-clone-AIOps#readme">README ↗</a></div>
-          </div>
-        </li>
-        <li class="box">
-          <div class="name"><b>Hy-Uni</b><span>2025 2학기 · FORIF</span></div>
-          <div>
-            <ul class="duties">
-              <li>포털 네트워크 트래픽 분석</li>
-              <li>동적 크롤링 스크립트 작성</li>
-              <li>강의 테이블 스키마 설계 및 데이터 적재</li>
-            </ul>
-            <div class="links"><a href="https://github.com/Geun-ni/Hy-Uni">GitHub ↗</a><a href="https://github.com/Geun-ni/Hy-Uni#readme">README ↗</a></div>
-          </div>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="block" aria-labelledby="ai-title">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="ai-title" lang="en">Main Prompt</h2>
-      </div>
-      <ol class="habits" role="list">
-        <li class="box"><details>
-          <summary><span class="habit-num">01</span><span>원문과 대조하기</span></summary>
-          <div class="detail-body">
+    <section id="ai" aria-labelledby="ai-title">
+      <h2 id="ai-title">AI와 일하기</h2>
+      <p class="cvc" lang="en">I <strong>collect</strong> data, <strong>verify</strong> it against the source, and <strong>correct</strong> what doesn't match.</p>
+      <p class="source">AI 코딩 도구와 일할 때 주는 규칙입니다.</p>
+      <ol class="habits">
+        <li>
+          <details><summary><span class="num">01</span><span>원문과 대조하기</span></summary>
             <p class="prompt-line" lang="en">Check every value against the original document before I use it. Mark anything you can't confirm instead of guessing.</p>
-          </div>
-        </details></li>
-        <li class="box"><details>
-          <summary><span class="habit-num">02</span><span>추측 전에 묻기</span></summary>
-          <div class="detail-body">
+          </details>
+          <button class="copy-btn" type="button">01 복사</button>
+        </li>
+        <li>
+          <details><summary><span class="num">02</span><span>추측 전에 묻기</span></summary>
             <p class="prompt-line" lang="en">If a requirement is unclear, state your assumptions or ask first. If there are several interpretations, don't silently pick one.</p>
-          </div>
-        </details></li>
-        <li class="box"><details>
-          <summary><span class="habit-num">03</span><span>요청한 것만 만들기</span></summary>
-          <div class="detail-body">
+          </details>
+          <button class="copy-btn" type="button">02 복사</button>
+        </li>
+        <li>
+          <details><summary><span class="num">03</span><span>요청한 것만 만들기</span></summary>
             <p class="prompt-line" lang="en">Implement only what I asked, as simply as possible. No extra features, abstractions, or unnecessary error handling.</p>
-          </div>
-        </details></li>
-        <li class="box"><details>
-          <summary><span class="habit-num">04</span><span>관련 코드만 수정하기</span></summary>
-          <div class="detail-body">
+          </details>
+          <button class="copy-btn" type="button">03 복사</button>
+        </li>
+        <li>
+          <details><summary><span class="num">04</span><span>관련 코드만 수정하기</span></summary>
             <p class="prompt-line" lang="en">When editing existing code, change only the lines related to the request and follow the existing style. Mention unrelated issues instead of fixing them.</p>
-          </div>
-        </details></li>
-        <li class="box"><details>
-          <summary><span class="habit-num">05</span><span>검증하기</span></summary>
-          <div class="detail-body">
+          </details>
+          <button class="copy-btn" type="button">04 복사</button>
+        </li>
+        <li>
+          <details><summary><span class="num">05</span><span>검증하기</span></summary>
             <p class="prompt-line" lang="en">For multi-step work, show a short plan as "step &rarr; how to verify" first. For bug fixes, start with a test that reproduces the bug.</p>
-          </div>
-        </details></li>
+          </details>
+          <button class="copy-btn" type="button">05 복사</button>
+        </li>
       </ol>
-      <p class="source" lang="en">These are the rules I give AI coding tools when I work with them.</p>
-    </div>
-  </section>
+    </section>
 
-  <section class="block" aria-labelledby="etc-title">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="etc-title" lang="en">Others</h2>
-      </div>
-      <div class="others">
-        <div>
-          <h3>활동</h3>
-          <ul class="etc">
-            <li>한양대학교 기술혁신대학 봉사동아리 시나브로 (2025.03 ~ 2026.02) 기획팀: 업체 조사 및 컨택 담당</li>
-            <li>한양대학교 기술혁신대학 봉사동아리 시나브로 (2026.02 ~ 현재) 기획1팀 팀장: 총괄 업무, 기업 협찬 제안서 작성</li>
-          </ul>
-        </div>
-        <div>
-          <h3>수업 프로젝트</h3>
-          <ul class="etc">
-            <li>데이터구조입문 기말 프로젝트 (2025-1): 온라인 쇼핑몰 주문 처리 시스템 설계·구현 (큐·해시 테이블)</li>
-            <li>ESG평가방법론 강의 프로젝트 (2026-1): SK하이닉스·신한금융지주 ESG 사회(S) 부문 데이터 수집·평가</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
+    <section id="others" aria-labelledby="others-title">
+      <h2 id="others-title">활동</h2>
+      <ul class="etc">
+        <li>한양대학교 기술혁신대학 봉사동아리 시나브로 (2026.02 ~ 현재) 기획1팀 팀장: 총괄 업무, 기업 협찬 제안서 작성</li>
+        <li>한양대학교 기술혁신대학 봉사동아리 시나브로 (2025.03 ~ 2026.02) 기획팀: 업체 조사 및 컨택 담당</li>
+        <li>FORIF (2025.09 ~ 2025.12, 2026.09 ~ 2026.12)</li>
+      </ul>
+      <h3>수업 프로젝트</h3>
+      <ul class="etc">
+        <li>데이터구조입문 기말 프로젝트 (2025-1): 온라인 쇼핑몰 주문 처리 시스템 설계·구현 (큐·해시 테이블)</li>
+        <li>ESG평가방법론 강의 프로젝트 (2026-1): SK하이닉스·신한금융지주 ESG 사회(S) 부문 데이터 수집·평가</li>
+      </ul>
+    </section>
 
-<footer class="footer">
-  <div class="wrap footer-inner">
-    <span class="pixel">Geuni | <span id="mail" data-u="wjdrms279836" data-d="gmail.com">wjdrms279836 [at] gmail.com</span></span>
-    <a href="https://github.com/Geun-ni">GitHub ↗</a>
-    <p lang="en">This site was built with Claude Code and Codex. Music: made with Suno.</p>
-  </div>
-</footer>
+    <footer>
+      <p><span id="mail" data-u="wjdrms279836" data-d="gmail.com">wjdrms279836 [at] gmail.com</span></p>
+      <p class="links"><a href="https://github.com/Geun-ni">GitHub <span aria-hidden="true">↗</span></a><a href="https://suno.com/s/BUUSTL8tAWgf7xvu" target="_blank" rel="noopener">BGM 듣기 (Suno, 새 탭) <span aria-hidden="true">↗</span></a></p>
+      <p class="built" lang="en">This site was built with Claude Code and Codex. Music: made with Suno.</p>
+    </footer>
+  </main>
 
-<p id="copy-live" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></p>
-
-<a class="to-top" href="#page-top" aria-label="맨 위로 이동">
-  <svg class="sprite" width="20" height="12" viewBox="0 0 5 3" aria-hidden="true"><rect x="2" y="0" width="1" height="1" fill="currentColor"/><rect x="1" y="1" width="3" height="1" fill="currentColor"/><rect x="0" y="2" width="5" height="1" fill="currentColor"/></svg>
-  TOP
-</a>
+<p id="live" class="sr" role="status"></p>
 </body>
 </html>
