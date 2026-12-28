@@ -44,6 +44,8 @@ h1 { font-size: clamp(1.875rem, 8.6vw, 5.25rem); font-weight: 900; letter-spacin
 .what span { color: var(--muted); }
 .bar { display: block; position: relative; height: .75rem; margin-block: .35rem .75rem; background: var(--chip); }
 .bar::after { content: ""; position: absolute; top: 0; bottom: 0; left: calc(var(--a) / 77 * 100%); width: max(4px, (var(--b) - var(--a)) / 77 * 100%); background: var(--c); }
+/* 한 줄에 두 기간: 두 번째 구간 */
+.split .bar::before { content: ""; position: absolute; top: 0; bottom: 0; left: calc(var(--a2) / 77 * 100%); width: calc((var(--b2) - var(--a2)) / 77 * 100%); background: var(--c); }
 .bar-work { --c: var(--work); }
 .bar-plan { --c: var(--school); }
 .bar-lead { --c: var(--lead); }
@@ -68,6 +70,7 @@ h1 { font-size: clamp(1.875rem, 8.6vw, 5.25rem); font-weight: 900; letter-spacin
   .track a:focus-visible .bar { outline: 3px solid var(--link); outline-offset: 2px; }
   .bar { position: absolute; top: 0; height: 100%; margin: 0; left: calc(var(--a) / 77 * 100%); width: calc((var(--b) - var(--a)) / 77 * 100%); background: var(--c); }
   .bar::after { display: none; }
+  .split .bar::before { left: calc((var(--a2) - var(--a)) / (var(--b) - var(--a)) * 100%); width: calc((var(--b2) - var(--a2)) / (var(--b) - var(--a)) * 100%); }
   .what { position: relative; z-index: 1; }
   /* 긴 막대는 글자를 안에 */
   .work-lane li, .work-lane .bar { height: 5rem; }
