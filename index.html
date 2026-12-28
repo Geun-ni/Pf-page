@@ -9,7 +9,7 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Crect width='8' height='8' rx='1' fill='%23141414'/%3E%3Cpath fill='%23f3f5f4' d='M2 1h5v6H2z'/%3E%3Cpath fill='%23f2b705' d='M7 2h1v2H7z'/%3E%3C/svg%3E">
   <script>try{var p=localStorage.getItem('geun-ni-pf-page-theme');if(p)document.documentElement.dataset.theme=p}catch(e){}</script>
   <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="style.css?v=15">
+  <link rel="stylesheet" href="style.css?v=22">
   <script src="theme.js?v=9" defer></script>
 </head>
 <body>
@@ -32,8 +32,7 @@
       <h1 id="intro">현업을 이해하고,<br>AI로 문제를 푸는 사람.</h1>
       <p class="actions"><a class="cta" href="#projects">프로젝트 근거 보기 <span aria-hidden="true">↓</span></a><span class="lead">현업 4년의 대조와 개선을, 지금은 AI와 함께 시스템으로 만듭니다.</span></p>
 
-      <div class="timeline" role="group" aria-label="2020년 8월부터 2026년 12월까지의 연대기">
-        <p class="years" aria-hidden="true"><span style="--a:5">2021</span><span style="--a:17">2022</span><span style="--a:29">2023</span><span style="--a:41">2024</span><span style="--a:53">2025</span><span style="--a:65">2026</span></p>
+      <div class="timeline" role="group" aria-label="2020년부터 2026년까지의 연표">
         <button class="cat" type="button" aria-label="고양이 점프시키기">
           <svg viewBox="0 0 100 80" aria-hidden="true">
             <path fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" d="M14 70C0 66 2 44 8 34"/>
@@ -41,28 +40,35 @@
             <g class="eyes"><circle cx="57" cy="38" r="3.5"/><circle cx="71" cy="38" r="3.5"/></g>
           </svg>
         </button>
-        <p class="lane" id="lane1">실무</p>
-        <ul class="track work-lane" aria-labelledby="lane1">
-          <li class="bar-work" style="--a:0;--b:48"><a href="#career"><span class="what"><strong>에이플러스에셋 어드바이저</strong> <span>HR·총무, 자산·계약 · 2020.08–2024.07</span></span><span class="bar" aria-hidden="true"></span></a></li>
-        </ul>
-        <p class="lane" id="lane2">학교</p>
-        <ul class="track school-lane" aria-labelledby="lane2">
-          <li class="bar-lead" style="--a:43;--b:77"><div><span class="what"><strong>한양대학교 산업융합학부 정보공학</strong> <span>2024.03 입학 · 재학 중 (2028.02 졸업 예정)</span></span><span class="bar" aria-hidden="true"></span></div></li>
-        </ul>
-        <ul class="track school-lane" aria-labelledby="lane2">
-          <li class="bar-plan" style="--a:55;--b:66"><a href="#others"><span class="what"><strong>시나브로 기획팀</strong> <span>2025.03–2026.02</span></span><span class="bar" aria-hidden="true"></span></a></li>
-          <li class="bar-lead" style="--a:66;--b:77"><a href="#others"><span class="what"><strong>시나브로 팀장</strong> <span>2026.02–현재</span></span><span class="bar" aria-hidden="true"></span></a></li>
-        </ul>
-        <ul class="track project-lane" aria-labelledby="lane2">
-          <li class="bar-plan split" style="--a:61;--b:65;--a2:73;--b2:77"><a href="#others"><span class="what"><strong>FORIF</strong> <span>2025.09–12 · 2026.09–12</span></span><span class="bar" aria-hidden="true"></span></a></li>
-        </ul>
-        <p class="lane" id="lane3">프로젝트</p>
-        <ul class="track project-lane" aria-labelledby="lane3">
-          <li class="bar-project" style="--a:61;--b:65"><a href="#p-hy"><span class="what"><strong>Hy-Uni</strong> <span>강의 데이터 수집 · 2025 2학기</span></span><span class="bar" aria-hidden="true"></span></a></li>
-          <li class="bar-project" style="--a:72;--b:73"><a href="#p-tving"><span class="what"><strong>TVING AIOps</strong> <span>진단 도구 · 2026.08</span></span><span class="bar" aria-hidden="true"></span></a></li>
-          <li class="bar-project" style="--a:75;--b:77"><a href="#p-bid"><span class="what"><strong>Bidmate_AI</strong> <span>입찰공고 수집·조회 · 2026.11–진행 중</span></span><span class="bar" aria-hidden="true"></span></a></li>
-          <li class="bar-project" style="--a:76;--b:77"><a href="#p-kong"><span class="what"><strong>콩닥</strong> <span>FORIF 해커톤 1위 · 2026.12</span></span><span class="bar" aria-hidden="true"></span></a></li>
-        </ul>
+        <div class="year">
+          <p class="year-no">2020</p>
+          <ul>
+            <li><a class="row" href="#career"><span class="when">08–2024.07</span><span class="kind k-work">실무</span><strong>에이플러스에셋 어드바이저</strong><span class="desc">4년 · HR·총무, 자산·계약 관리</span></a></li>
+          </ul>
+        </div>
+        <div class="year">
+          <p class="year-no">2024</p>
+          <ul>
+            <li><div class="row"><span class="when">03</span><span class="kind k-school">학교</span><strong>한양대학교 산업융합학부 정보공학</strong><span class="desc">입학 · 재학 중 (2028.02 졸업 예정)</span></div></li>
+          </ul>
+        </div>
+        <div class="year">
+          <p class="year-no">2025</p>
+          <ul>
+            <li><a class="row" href="#others"><span class="when">03</span><span class="kind k-school">활동</span><strong>시나브로 기획팀</strong><span class="desc">업체 조사 및 컨택 담당</span></a></li>
+            <li><a class="row" href="#p-hy"><span class="when">09–12</span><span class="kind k-project">프로젝트</span><strong>Hy-Uni</strong><span class="desc">강의 데이터 수집 · FORIF 해커톤 2위</span></a></li>
+          </ul>
+        </div>
+        <div class="year">
+          <p class="year-no">2026</p>
+          <ul>
+            <li><a class="row" href="#others"><span class="when">02–현재</span><span class="kind k-school">활동</span><strong>시나브로 기획팀 팀장</strong><span class="desc">총괄 업무, 기업 협찬 제안서 작성</span></a></li>
+            <li><a class="row" href="#p-tving"><span class="when">08</span><span class="kind k-project">프로젝트</span><strong>TVING AIOps</strong><span class="desc">AWS 배포와 진단 도구</span></a></li>
+            <li><a class="row" href="#others"><span class="when">09–12</span><span class="kind k-school">활동</span><strong>FORIF</strong><span class="desc">2025.09–12에 이어 활동</span></a></li>
+            <li><a class="row" href="#p-bid"><span class="when">11–현재</span><span class="kind k-project">프로젝트</span><strong>Bidmate_AI</strong><span class="desc">입찰공고 수집·DB·조회 API</span></a></li>
+            <li><a class="row" href="#p-kong"><span class="when">12</span><span class="kind k-project">프로젝트</span><strong>콩닥</strong><span class="desc">FORIF 해커톤 1위 · 안전 확인·사고 접수 화면 구현</span></a></li>
+          </ul>
+        </div>
       </div>
     </section>
 
