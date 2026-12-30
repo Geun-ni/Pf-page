@@ -32,7 +32,7 @@ code { font-family: ui-monospace, Consolas, monospace; font-size: .88em; backgro
 .cover { padding-top: 1.75rem; }
 h1 { font-size: clamp(1.875rem, 8.6vw, 4rem); font-weight: 900; letter-spacing: -.04em; line-height: 1.16; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 1.25rem; }
-.cta { display: inline-flex; align-items: center; gap: .5rem; min-height: 52px; padding: 0 1.75rem; background: var(--cta); color: var(--bg); border-radius: 10px; font-weight: 700; text-decoration: none; }
+.cta { display: inline-flex; align-items: center; gap: .5rem; min-height: 52px; padding: 0 1.75rem; background: var(--cta); color: var(--bg); font-weight: 700; text-decoration: none; }
 .lead { font-size: 1.15rem; }
 
 .timeline { position: relative; margin-top: 3.5rem; }
@@ -40,7 +40,7 @@ h1 { font-size: clamp(1.875rem, 8.6vw, 4rem); font-weight: 900; letter-spacing: 
 .timeline li { margin: .5rem 0 0; }
 .year { border-top: 2px solid var(--line); padding-block: .25rem; }
 .year-no { font-size: 1.75rem; font-weight: 900; line-height: 1.2; padding-top: .5rem; font-variant-numeric: tabular-nums; }
-.row { display: flex; flex-wrap: wrap; gap: 0 .75rem; align-content: center; align-items: baseline; min-height: 44px; padding: .75rem .9rem; border-radius: 12px; background: var(--card); color: inherit; text-decoration: none; line-height: 1.5; }
+.row { display: flex; flex-wrap: wrap; gap: 0 .75rem; align-content: center; align-items: baseline; min-height: 44px; padding: .75rem .9rem; background: var(--card); color: inherit; text-decoration: none; line-height: 1.5; }
 .row strong { flex-basis: 100%; font-size: 1.1rem; }
 .when { font-weight: 700; font-variant-numeric: tabular-nums; }
 .kind { white-space: nowrap; font-size: .9rem; font-weight: 700; }
@@ -88,7 +88,16 @@ li::marker { color: var(--link); }
 .project-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 1rem; }
 .project-head h3 { font-size: 1.5rem; }
 .project-head p { color: var(--muted); font-size: .95rem; }
-.duties { color: var(--muted); }
+.summary { margin-top: .5rem; max-width: 46rem; }
+.facts { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); gap: .5rem 1rem; margin: .75rem 0; }
+.facts dt { font-weight: 800; }
+.facts dd { margin: 0; }
+.facts ul { margin: 0; }
+.shot { margin: .5rem 0 1rem; max-width: 30rem; }
+.shot img { display: block; width: 100%; height: auto; border: 1.5px solid var(--rule); border-radius: 8px; }
+.shot figcaption { color: var(--muted); font-size: .9rem; }
+.term { display: block; font-weight: 400; font-size: .9rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.sub-role { margin-top: 1.5rem; }
 .links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-block: .5rem; font-weight: 700; }
 .links a, .case-body li a { display: inline-block; line-height: 44px; }
 details > summary { cursor: pointer; }
@@ -120,7 +129,7 @@ body { -webkit-user-select: none; user-select: none; }
 
 .links a, .case-body li a { overflow-wrap: anywhere; }
 main { padding-bottom: 3rem; }
-section[id] { scroll-margin-top: 4rem; }
+section[id], h3[id] { scroll-margin-top: 4rem; }
 #others h3 { margin-top: 1.5rem; }
 @media (max-width: 40rem) {
   .nav { justify-content: space-between; gap: 0 .25rem; font-size: .8125rem; }
