@@ -8,8 +8,8 @@
 }
 /* 블록 색: 두 테마에서 같고, 위의 글자는 항상 --on */
 :root { --on: #10142b; }
-.c-work { --c: #ff6b4a; } .c-school { --c: #2fd3a5; } .c-hy { --c: #ffc83d; } .c-lead { --c: #b78bff; }
-.c-tving { --c: #5ab4ff; } .c-bid { --c: #ff8fc3; } .c-kong { --c: #c6e65a; } .c-text { --c: #7fe3ee; }
+.c-work { --c: #e27a62; } .c-school { --c: #55bd9c; } .c-hy { --c: #e8bd5a; } .c-lead { --c: #a98fdc; }
+.c-tving { --c: #72a8dc; } .c-bid { --c: #e295b6; } .c-kong { --c: #b4ca70; } .c-text { --c: #8ac8d0; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-size: 1.0625rem; line-height: 1.7; word-break: keep-all; overflow-wrap: anywhere; }
@@ -45,37 +45,52 @@ h1 em { font-style: normal; color: var(--accent); }
 .pick :focus-visible { outline-color: var(--on); }
 .pick-when { font-weight: 700; font-variant-numeric: tabular-nums; }
 .pick-name { font-size: 1.5rem; font-weight: 900; }
-.well { overflow: hidden; border: solid var(--rule); border-width: 0 4px 4px; padding: 6px 6px 3px; }
+.well { position: relative; overflow: hidden; border: solid var(--rule); border-width: 0 4px 4px; padding: 6px 6px 3px; }
 .stack { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column-reverse; gap: 6px; }
-.piece { margin: 0; background: var(--c); animation: drop .42s cubic-bezier(.55,0,.85,.55) backwards, clear .7s linear forwards; animation-delay: calc(var(--i) * .33s), 5s; }
+.piece { margin: 0; background: var(--c); border-block: 3px solid; border-color: rgb(255 255 255 / .28) transparent rgb(0 0 0 / .16); animation: drop .56s backwards; animation-delay: calc(var(--i) * .38s); }
 .piece a { display: block; min-height: 56px; color: var(--on); text-decoration: none; }
 .piece a:focus-visible { outline-color: var(--ink); }
 .piece svg { display: none; }
 .label { display: flex; flex-direction: column; justify-content: center; padding: .6rem .9rem; line-height: 1.4; font-size: .875rem; }
 .label strong { font-size: 1.125rem; font-weight: 900; }
+.label { word-break: keep-all; }
 .when { font-variant-numeric: tabular-nums; font-weight: 700; }
 /* 고양이: 블록이 다 쌓인 뒤 What's next? 칸 위에 내려앉고, 누르면 점프 */
-.cat { display: block; position: relative; width: 72px; height: 58px; margin: 0; padding: 0; border: 0; background: none; color: var(--ink); cursor: pointer; animation: drop .42s cubic-bezier(.55,0,.85,.55) 2.64s backwards; }
+.cat { display: block; position: relative; width: 72px; height: 58px; margin: 0; padding: 0; border: 0; background: none; color: var(--ink); cursor: pointer; animation: drop .56s 3s backwards; }
 .cat svg { display: block; width: 100%; height: 100%; overflow: visible; }
 .cat .eyes { fill: var(--accent); }
 .cat.jump svg { animation: jump .5s cubic-bezier(.2,.8,.2,1); }
 @keyframes jump { 40% { transform: translateY(-22px); } }
 /* 다음 칸: 점선 빈 블록. 위에서 떨어지지 않고 마지막에 나타남 */
-.piece.next { order: 1; min-height: 56px; background: none; border: 2px dashed var(--muted); color: var(--muted); animation-name: appear; }
+.piece.next { order: 1; min-height: 56px; background: none; border: 2px dashed var(--muted); color: var(--muted); animation: appear .4s 2.8s backwards; }
 @keyframes appear { from { opacity: 0; } }
 .perch { order: 2; display: flex; justify-content: flex-end; margin: 0 1.5rem -8px 0; }
-/* 다 쌓이면 번쩍이고 사라진다. 다시 쌓기로 되돌림 */
-@keyframes clear { 20%, 60% { filter: brightness(2.2); } 40% { filter: none; } 100% { filter: brightness(2.2); opacity: 0; visibility: hidden; } }
-@keyframes drop { from { transform: translateY(-110vh); } }
-@media (max-width: 63.99rem) { .pick { display: none; } }
+/* 낙하: 우물 위에서 점점 빨라지다가 바닥에서 2px만 눌렸다가 멈춤 */
+@keyframes drop {
+  0% { transform: translateY(-46rem); opacity: 0; animation-timing-function: cubic-bezier(.45,0,.8,.6); }
+  10% { opacity: 1; }
+  80% { transform: none; animation-timing-function: ease-out; }
+  90% { transform: translateY(2px); animation-timing-function: ease-in; }
+}
+.stack.wait > li, .stack.wait .cat { animation-play-state: paused; }
+/* 줄 삭제: 글자를 먼저 감추고, 칸 판(.board)이 아래 줄부터 지움. 순서는 theme.js */
+.label { transition: opacity .22s; }
+.stack.fading .label:not(.next .label) { opacity: 0; }
+.stack.cleared > .piece:not(.next) { visibility: hidden; }
+.board { position: absolute; inset: 0; margin: 0; pointer-events: none; }
+.board i { position: absolute; box-sizing: border-box; background: var(--c); border: solid 5px; border-color: rgb(255 255 255 / .22) rgb(0 0 0 / .14) rgb(0 0 0 / .14) rgb(255 255 255 / .22); }
+.again { display: none; position: absolute; left: 50%; bottom: 6rem; translate: -50%; }
+@media (max-width: 63.99rem) { .pick { display: none; } .stack { position: relative; } .piece:not(.next) { min-width: 80%; } .well.cleared .again { display: block; } }
 @media (min-width: 64rem) {
   .cover { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 3rem; align-items: end; }
   .well { container-type: inline-size; }
   .stack { display: block; position: relative; aspect-ratio: 800 / 756; }
-  .piece { position: absolute; background: none; pointer-events: none; }
+  .piece { position: absolute; border: 0; background: none; pointer-events: none; }
   .piece a { position: relative; height: 100%; min-height: 0; }
   .piece svg { display: block; width: 100%; height: 100%; overflow: visible; }
   .fill { fill: var(--c); pointer-events: auto; }
+  .lit { fill: #fff; opacity: .18; pointer-events: none; }
+  .shade { fill: #000; opacity: .1; pointer-events: none; }
   .edge { fill: none; stroke: var(--bg); stroke-width: 6px; stroke-linecap: square; vector-effect: non-scaling-stroke; }
   .piece a:hover .fill, .piece a[aria-current="true"] .fill { filter: brightness(1.14); }
   .piece a:focus-visible { outline: none; }
@@ -92,7 +107,7 @@ h1 em { font-style: normal; color: var(--accent); }
 /* 본문 장 */
 section[id] { padding-top: 4.5rem; scroll-margin-top: 1rem; }
 h2 { font-size: clamp(2rem, 5vw, 3.25rem); font-weight: 900; letter-spacing: -.03em; padding-bottom: .75rem; margin-bottom: 1.5rem; }
-#career { --c: #ff6b4a; } #projects { --c: #ff8fc3; } #ai { --c: #2fd3a5; } #others { --c: #b78bff; }
+#career { --c: #e27a62; } #projects { --c: #e295b6; } #ai { --c: #55bd9c; } #others { --c: #a98fdc; }
 h2::before { content: ""; display: inline-block; width: .44em; height: .44em; margin-right: 1.05em; vertical-align: .34em; background: var(--c); box-shadow: .49em 0 var(--c), .49em -.49em var(--c); }
 h3 { font-size: 1.2rem; font-weight: 800; }
 h4 { font-size: 1.05rem; font-weight: 700; }
@@ -167,3 +182,4 @@ section[id], h3[id] { scroll-margin-top: 4rem; }
 
 /* 제목과 블록 이름: 네모진 표제 서체. 한 가지 굵기뿐이라 400으로 고정 */
 h1, h2, .label strong, .pick-name, .project-head h3 { font-family: "Black Han Sans", "Pretendard Variable", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-weight: 400; letter-spacing: 0; }
+@media (prefers-reduced-motion: reduce) { .replay { display: none !important; } }
