@@ -45,7 +45,7 @@ h1 em { font-style: normal; color: var(--accent); }
 .pick :focus-visible { outline-color: var(--on); }
 .pick-when { font-weight: 700; font-variant-numeric: tabular-nums; }
 .pick-name { font-size: 1.5rem; font-weight: 900; }
-.well { position: relative; overflow: hidden; border: solid var(--rule); border-width: 0 4px 4px; padding: 6px 6px 3px; }
+.well { overflow: hidden; border: solid var(--rule); border-width: 0 4px 4px; padding: 6px 6px 3px; }
 .stack { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column-reverse; gap: 6px; }
 .piece { margin: 0; background: var(--c); border-block: 3px solid; border-color: rgb(255 255 255 / .28) transparent rgb(0 0 0 / .16); animation: drop .56s backwards; animation-delay: calc(var(--i) * .38s); }
 .piece a { display: block; min-height: 56px; color: var(--on); text-decoration: none; }
@@ -73,14 +73,7 @@ h1 em { font-style: normal; color: var(--accent); }
   90% { transform: translateY(2px); animation-timing-function: ease-in; }
 }
 .stack.wait > li, .stack.wait .cat { animation-play-state: paused; }
-/* 줄 삭제: 글자를 먼저 감추고, 칸 판(.board)이 아래 줄부터 지움. 순서는 theme.js */
-.label { transition: opacity .22s; }
-.stack.fading .label:not(.next .label) { opacity: 0; }
-.stack.cleared > .piece:not(.next) { visibility: hidden; }
-.board { position: absolute; inset: 0; margin: 0; pointer-events: none; }
-.board i { position: absolute; box-sizing: border-box; background: var(--c); border: solid 5px; border-color: rgb(255 255 255 / .22) rgb(0 0 0 / .14) rgb(0 0 0 / .14) rgb(255 255 255 / .22); }
-.again { display: none; position: absolute; left: 50%; bottom: 6rem; translate: -50%; }
-@media (max-width: 63.99rem) { .pick { display: none; } .stack { position: relative; } .piece:not(.next) { min-width: 80%; } .well.cleared .again { display: block; } }
+@media (max-width: 63.99rem) { .pick { display: none; } .piece:not(.next) { min-width: 80%; } }
 @media (min-width: 64rem) {
   .cover { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 3rem; align-items: end; }
   .well { container-type: inline-size; }
@@ -177,7 +170,7 @@ section[id], h3[id] { scroll-margin-top: 4rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .piece, .cat, .cat.jump svg { animation: none; }
+  .piece, .piece.next, .cat, .cat.jump svg { animation: none; }
 }
 
 /* 제목과 블록 이름: 네모진 표제 서체. 한 가지 굵기뿐이라 400으로 고정 */

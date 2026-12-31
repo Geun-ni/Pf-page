@@ -6,7 +6,7 @@ related_targets: []
 ---
 
 # index.html
-Scope: 포트폴리오 한 장. Mode: experience. Audience: AI 활용·기획 직무 채용 검토자. Job: 경력 흐름 파악. 블록은 다 쌓인 뒤 사라진다(사용자 결정).
+Scope: 포트폴리오 한 장. Mode: experience. Audience: AI 활용·기획 직무 채용 검토자. Job: 경력 흐름 파악. 블록은 다 쌓인 뒤 계속 표시한다(사용자 결정).
 
 ## Direction contract
 THESIS: 이력이 블록처럼 하나씩 쌓인다. 일반 포트폴리오의 카드 나열을 쓰지 않는다.
