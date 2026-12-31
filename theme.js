@@ -66,10 +66,17 @@
     pick.querySelector('.pick-desc').textContent = a.querySelector('.desc').textContent;
     pick.querySelector('.pick-link').setAttribute('href', a.getAttribute('href'));
   });
+  const cat = document.querySelector('.cat');
+  cat.addEventListener('click', () => {
+    cat.classList.remove('jump');
+    void cat.offsetWidth;
+    cat.classList.add('jump');
+  });
   document.querySelector('.replay').addEventListener('click', () => {
-    for (const p of stack.children) p.style.animationName = 'none';
+    const falling = [...stack.children, cat];
+    for (const p of falling) p.style.animationName = 'none';
     void stack.offsetWidth;
-    for (const p of stack.children) p.style.animationName = '';
+    for (const p of falling) p.style.animationName = '';
   });
 
   const tabs = [...document.querySelectorAll('.nav a[href^="#"]')];

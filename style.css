@@ -54,6 +54,12 @@ h1 em { font-style: normal; color: var(--accent); }
 .label { display: flex; flex-direction: column; justify-content: center; padding: .6rem .9rem; line-height: 1.4; font-size: .875rem; }
 .label strong { font-size: 1.125rem; font-weight: 900; }
 .when { font-variant-numeric: tabular-nums; font-weight: 700; }
+/* 고양이: 블록이 다 쌓인 뒤 맨 위에 내려앉고, 누르면 점프 */
+.cat { display: block; position: relative; width: 72px; height: 58px; margin: 0 1.5rem -11px auto; padding: 0; border: 0; background: none; color: var(--ink); cursor: pointer; animation: drop .42s cubic-bezier(.55,0,.85,.55) 2.64s backwards; }
+.cat svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.cat .eyes { fill: var(--accent); }
+.cat.jump svg { animation: jump .5s cubic-bezier(.2,.8,.2,1); }
+@keyframes jump { 40% { transform: translateY(-22px); } }
 @keyframes drop { from { transform: translateY(-110vh); } }
 @media (max-width: 63.99rem) { .pick { display: none; } }
 @media (min-width: 64rem) {
@@ -146,7 +152,7 @@ section[id], h3[id] { scroll-margin-top: 4rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .piece { animation: none; }
+  .piece, .cat, .cat.jump svg { animation: none; }
 }
 
 /* 제목과 블록 이름: 네모진 표제 서체. 한 가지 굵기뿐이라 400으로 고정 */
