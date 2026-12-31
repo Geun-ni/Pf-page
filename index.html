@@ -9,15 +9,16 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Crect width='8' height='8' rx='1' fill='%23141414'/%3E%3Cpath fill='%23f3f5f4' d='M2 1h5v6H2z'/%3E%3Cpath fill='%23f2b705' d='M7 2h1v2H7z'/%3E%3C/svg%3E">
   <script>try{var p=localStorage.getItem('geun-ni-pf-page-theme');if(p)document.documentElement.dataset.theme=p}catch(e){}</script>
   <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="style.css?v=30">
-  <script src="theme.js?v=9" defer></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap">
+  <link rel="stylesheet" href="style.css?v=32">
+  <script src="theme.js?v=10" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
 
 <header class="top">
   <p>이정근(Geuni) · 한양대학교 정보공학전공</p>
-  <button class="theme" type="button" role="switch" aria-checked="false" id="theme-switch">다크 모드</button>
+  <button class="theme" type="button" role="switch" aria-checked="true" id="theme-switch">다크 모드</button>
 </header>
 <nav class="nav" aria-label="항목">
   <a href="#career">업무 경력</a>
@@ -29,47 +30,44 @@
 
 <main id="main" tabindex="-1">
     <section class="cover" aria-labelledby="intro">
-      <h1 id="intro">현업을 이해하고,<br>AI로 문제를 푸는 사람.</h1>
-      <p class="actions"><a class="cta" href="#projects">프로젝트 살펴보기 <span aria-hidden="true">↓</span></a><span class="lead">약 4년간의 실무 경험을 바탕으로, AI와 함께 업무의 문제를 해결합니다.</span></p>
-
-      <div class="timeline" role="group" aria-label="2020년부터 2026년까지의 연표">
-        <button class="cat" type="button" aria-label="고양이 점프시키기">
-          <svg viewBox="0 0 100 80" aria-hidden="true">
-            <path fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" d="M14 70C0 66 2 44 8 34"/>
-            <path fill="currentColor" d="M12 76C2 60 8 40 24 38c8-1 14 2 20 2V14l12 11h12L80 14v30c0 8-4 12-10 14l4 18H62l-4-14H38l-2 14z"/>
-            <g class="eyes"><circle cx="57" cy="38" r="3.5"/><circle cx="71" cy="38" r="3.5"/></g>
-          </svg>
-        </button>
-        <div class="year">
-          <p class="year-no">2020</p>
-          <ul>
-            <li><a class="row" href="#career"><span class="when">08–2024.07</span><span class="kind k-work">실무</span><strong>에이플러스에셋 어드바이저</strong><span class="desc">약 4년 · 지점 사무총무, 본사 HR·총무</span></a></li>
-          </ul>
+      <div class="pitch">
+        <h1 id="intro">현업을 이해하고,<br><em>AI로 문제를<br>푸는 사람.</em></h1>
+        <p class="lead">약 4년간의 실무 경험을 바탕으로, AI와 함께 업무의 문제를 해결합니다.</p>
+        <p class="actions"><a class="cta" href="#projects">프로젝트 살펴보기 <span aria-hidden="true">↓</span></a><button class="replay" type="button">다시 쌓기</button></p>
+        <div class="pick c-bid" aria-live="polite">
+          <p class="pick-when">2026.11</p>
+          <p class="pick-name">Bidmate_AI</p>
+          <p class="pick-desc">957건 중 저장 값 오류 1건 특정</p>
+          <a class="pick-link" href="#p-bid">자세히 보기 <span aria-hidden="true">↓</span></a>
         </div>
-        <div class="year">
-          <p class="year-no">2024</p>
-          <ul>
-            <li><div class="row"><span class="when">03</span><span class="kind k-school">학교</span><strong>한양대학교 정보공학전공</strong><span class="desc">입학 · 재학 중 (2028.02 졸업 예정)</span></div></li>
-          </ul>
-        </div>
-        <div class="year">
-          <p class="year-no">2025</p>
-          <ul>
-            <li><a class="row" href="#others"><span class="when">03</span><span class="kind k-school">활동</span><strong>시나브로 기획팀</strong><span class="desc">업체 조사 및 컨택 담당</span></a></li>
-            <li><a class="row" href="#p-hy"><span class="when">09–12</span><span class="kind k-project">프로젝트</span><strong>Hy-Uni</strong><span class="desc">강의 데이터 수집 · FORIF 해커톤 2위</span></a></li>
-          </ul>
-        </div>
-        <div class="year">
-          <p class="year-no">2026</p>
-          <ul>
-            <li><a class="row" href="#others"><span class="when">02–현재</span><span class="kind k-school">활동</span><strong>시나브로 기획팀 팀장</strong><span class="desc">총괄 업무, 기업 협찬 제안서 작성</span></a></li>
-            <li><a class="row" href="#p-tving"><span class="when">08</span><span class="kind k-project">프로젝트</span><strong>TVING AIOps</strong><span class="desc">AWS 배포와 진단 도구</span></a></li>
-            <li><a class="row" href="#others"><span class="when">09–12</span><span class="kind k-school">활동</span><strong>FORIF</strong><span class="desc">2025.09–12에 이어 활동</span></a></li>
-            <li><a class="row" href="#p-bid"><span class="when">11–현재</span><span class="kind k-project">프로젝트</span><strong>Bidmate_AI</strong><span class="desc">입찰공고 수집·DB·조회 API</span></a></li>
-            <li><a class="row" href="#p-kong"><span class="when">12</span><span class="kind k-project">프로젝트</span><strong>Kongdak</strong><span class="desc">FORIF 해커톤 1위 · 안전 확인·사고 접수 화면 구현</span></a></li>
-            <li><a class="row" href="#p-text"><span class="when">12</span><span class="kind k-project">프로젝트</span><strong>텍스트마이닝</strong><span class="desc">SVM·LLM 감정 분류 평가</span></a></li>
-          </ul>
-        </div>
+      </div>
+      <div class="well">
+        <ol class="stack" aria-label="2020년부터 2026년까지의 이력, 오래된 순. 블록 크기는 기간과 비례하지 않습니다.">
+          <li class="piece c-work" style="--i:0;left:0%;bottom:0%;width:100%;height:25%"><a href="#career">
+            <svg viewBox="0 0 800 168" preserveAspectRatio="none" aria-hidden="true"><path class="fill" d="M0 84h100v84h-100zM100 84h100v84h-100zM200 84h100v84h-100zM300 84h100v84h-100zM400 84h100v84h-100zM500 84h100v84h-100zM600 84h100v84h-100zM700 84h100v84h-100zM0 0h100v84h-100zM100 0h100v84h-100zM200 0h100v84h-100z"/><path class="edge" d="M0 168h100M0 84v84M100 168h100M200 168h100M300 84h100M300 168h100M400 84h100M400 168h100M500 84h100M500 168h100M600 84h100M600 168h100M700 84h100M700 168h100M800 84v84M0 0h100M0 0v84M100 0h100M200 0h100M300 0v84"/></svg>
+            <span class="label" style="left:0.00%;top:50.00%;height:50.00%"><strong>에이플러스에셋</strong><span><span class="when">2020.08</span> · <span class="desc">실무 약 4년 · HR·총무, 계약 대조 검증</span></span></span></a></li>
+          <li class="piece c-school" style="--i:1;left:37.5%;bottom:12.5%;width:62.5%;height:25%"><a href="#others">
+            <svg viewBox="0 0 500 168" preserveAspectRatio="none" aria-hidden="true"><path class="fill" d="M0 84h100v84h-100zM100 84h100v84h-100zM200 84h100v84h-100zM300 84h100v84h-100zM400 84h100v84h-100zM200 0h100v84h-100zM300 0h100v84h-100zM400 0h100v84h-100z"/><path class="edge" d="M0 84h100M0 168h100M0 84v84M100 84h100M100 168h100M200 168h100M300 168h100M400 168h100M500 84v84M200 0h100M200 0v84M300 0h100M400 0h100M500 0v84"/></svg>
+            <span class="label" style="left:0.00%;top:50.00%;height:50.00%"><strong>한양대 정보공학</strong><span><span class="when">2024.03</span> · <span class="desc">2028.02 졸업 예정</span></span></span></a></li>
+          <li class="piece c-hy" style="--i:2;left:0%;bottom:25%;width:62.5%;height:25%"><a href="#p-hy">
+            <svg viewBox="0 0 500 168" preserveAspectRatio="none" aria-hidden="true"><path class="fill" d="M0 84h100v84h-100zM100 84h100v84h-100zM200 84h100v84h-100zM300 84h100v84h-100zM400 84h100v84h-100zM0 0h100v84h-100zM100 0h100v84h-100z"/><path class="edge" d="M0 168h100M0 84v84M100 168h100M200 84h100M200 168h100M300 84h100M300 168h100M400 84h100M400 168h100M500 84v84M0 0h100M0 0v84M100 0h100M200 0v84"/></svg>
+            <span class="label" style="left:0.00%;top:50.00%;height:50.00%"><strong>Hy-Uni</strong><span><span class="when">2025.09</span> · <span class="desc">강의 데이터 수집 · 해커톤 2위</span></span></span></a></li>
+          <li class="piece c-lead" style="--i:3;left:25%;bottom:37.5%;width:75%;height:25%"><a href="#others">
+            <svg viewBox="0 0 600 168" preserveAspectRatio="none" aria-hidden="true"><path class="fill" d="M0 84h100v84h-100zM100 84h100v84h-100zM200 84h100v84h-100zM300 84h100v84h-100zM400 84h100v84h-100zM500 84h100v84h-100zM400 0h100v84h-100zM500 0h100v84h-100z"/><path class="edge" d="M0 84h100M0 168h100M0 84v84M100 84h100M100 168h100M200 84h100M200 168h100M300 84h100M300 168h100M400 168h100M500 168h100M600 84v84M400 0h100M400 0v84M500 0h100M600 0v84"/></svg>
+            <span class="label" style="left:0.00%;top:50.00%;height:50.00%"><strong>시나브로 팀장</strong><span><span class="when">2026.02</span> · <span class="desc">총괄, 기업 협찬 제안서</span></span></span></a></li>
+          <li class="piece c-tving" style="--i:4;left:0%;bottom:50%;width:75%;height:25%"><a href="#p-tving">
+            <svg viewBox="0 0 600 168" preserveAspectRatio="none" aria-hidden="true"><path class="fill" d="M0 84h100v84h-100zM100 84h100v84h-100zM200 84h100v84h-100zM300 84h100v84h-100zM400 84h100v84h-100zM500 84h100v84h-100zM0 0h100v84h-100z"/><path class="edge" d="M0 168h100M0 84v84M100 84h100M100 168h100M200 84h100M200 168h100M300 84h100M300 168h100M400 84h100M400 168h100M500 84h100M500 168h100M600 84v84M0 0h100M0 0v84M100 0v84"/></svg>
+            <span class="label" style="left:0.00%;top:50.00%;height:50.00%"><strong>TVING AIOps</strong><span><span class="when">2026.08</span> · <span class="desc">AWS 배포와 진단 도구</span></span></span></a></li>
+          <li class="piece c-bid" style="--i:5;left:12.5%;bottom:62.5%;width:87.5%;height:25%"><a href="#p-bid" aria-current="true">
+            <svg viewBox="0 0 700 168" preserveAspectRatio="none" aria-hidden="true"><path class="fill" d="M0 84h100v84h-100zM100 84h100v84h-100zM200 84h100v84h-100zM300 84h100v84h-100zM400 84h100v84h-100zM500 84h100v84h-100zM600 84h100v84h-100zM500 0h100v84h-100zM600 0h100v84h-100z"/><path class="edge" d="M0 84h100M0 168h100M0 84v84M100 84h100M100 168h100M200 84h100M200 168h100M300 84h100M300 168h100M400 84h100M400 168h100M500 168h100M600 168h100M700 84v84M500 0h100M500 0v84M600 0h100M700 0v84"/></svg>
+            <span class="label" style="left:0.00%;top:50.00%;height:50.00%"><strong>Bidmate_AI</strong><span><span class="when">2026.11</span> · <span class="desc">957건 중 저장 값 오류 1건 특정</span></span></span></a></li>
+          <li class="piece c-kong" style="--i:6;left:0%;bottom:75%;width:50%;height:25%"><a href="#p-kong">
+            <svg viewBox="0 0 400 168" preserveAspectRatio="none" aria-hidden="true"><path class="fill" d="M0 84h100v84h-100zM100 84h100v84h-100zM200 84h100v84h-100zM300 84h100v84h-100zM0 0h100v84h-100zM100 0h100v84h-100z"/><path class="edge" d="M0 168h100M0 84v84M100 168h100M200 84h100M200 168h100M300 84h100M300 168h100M400 84v84M0 0h100M0 0v84M100 0h100M200 0v84"/></svg>
+            <span class="label" style="left:0.00%;top:50.00%;height:50.00%"><strong>Kongdak</strong><span><span class="when">2026.12</span> · <span class="desc">해커톤 1위</span></span></span></a></li>
+          <li class="piece c-text" style="--i:7;left:25%;bottom:75%;width:75%;height:25%"><a href="#p-text">
+            <svg viewBox="0 0 600 168" preserveAspectRatio="none" aria-hidden="true"><path class="fill" d="M200 84h100v84h-100zM300 84h100v84h-100zM0 0h100v84h-100zM100 0h100v84h-100zM200 0h100v84h-100zM300 0h100v84h-100zM400 0h100v84h-100zM500 0h100v84h-100z"/><path class="edge" d="M200 168h100M200 84v84M300 168h100M400 84v84M0 0h100M0 84h100M0 0v84M100 0h100M100 84h100M200 0h100M300 0h100M400 0h100M400 84h100M500 0h100M500 84h100M600 0v84"/></svg>
+            <span class="label" style="left:0.00%;top:0.00%;height:50.00%"><strong>텍스트마이닝</strong><span><span class="when">2026.12</span> · <span class="desc">SVM·LLM 감정 분류 평가</span></span></span></a></li>
+        </ol>
       </div>
     </section>
 
@@ -93,7 +91,7 @@
 
     <section id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">프로젝트</h2>
-      <article class="project" aria-labelledby="p-bid">
+      <article class="project c-bid" aria-labelledby="p-bid">
         <div class="project-head"><h3 id="p-bid">Bidmate_AI</h3><p>2026.11 – 진행 중 · 4인</p></div>
         <p class="summary">입찰 담당자가 공고별 참가 자격과 제출 서류를 쉽게 확인할 수 있도록 돕는 서비스입니다.</p>
         <dl class="facts"><dt>담당</dt><dd><ul><li>백엔드·데이터 담당</li><li>한전 공고 수집 (Open API + SRM 보완)</li><li>DB 설계와 공고 조회 API</li><li>HWP·HWPX·PDF 공고문 본문 추출</li><li>AI 초안의 이력 기록, 비교, 불러오기 API</li></ul></dd><dt>성과</dt><dd><ul><li>정정공고로 원문이 바뀌면 예전 AI 초안을 불러올 수 없도록 제한</li><li>저장 값 오류를 찾아 957건 중 1건을 특정하고, DB 사본에서 정정 검증</li></ul></dd></dl>
@@ -152,7 +150,7 @@
             </div>
           </details>
       </article>
-      <article class="project" aria-labelledby="p-text">
+      <article class="project c-text" aria-labelledby="p-text">
         <div class="project-head"><h3 id="p-text">텍스트마이닝: SVM·LLM 하이브리드 감정 분류</h3><p>2026.12 · 수업 프로젝트 · 3인</p></div>
         <p class="summary">대화를 불안·당황·상처로 분류할 때, 전통 모델이 헷갈리는 건만 LLM에 다시 묻는 방식의 성능을 평가했습니다.</p>
         <dl class="facts"><dt>담당</dt><dd><ul><li>라벨 검토</li><li>하이브리드 평가 설계·실행</li><li>결과 비교 및 검증</li></ul></dd><dt>성과</dt><dd><ul><li>팀 결과: 테스트 625건에서 정확도 SVM 단독 91.20% → 하이브리드 92.16%</li><li>확신도가 낮은 52건(8.32%)만 LLM에 전달</li><li>T4에서 직접 호출한 3회 평가의 최종 예측이 모두 일치</li></ul></dd></dl>
@@ -168,12 +166,12 @@
           </div>
         </details>
       </article>
-      <article class="project" aria-labelledby="p-kong">
+      <article class="project c-kong" aria-labelledby="p-kong">
         <div class="project-head"><h3 id="p-kong">Kongdak</h3><p>2026.12 · 7인</p></div>
         <p class="summary">접촉사고를 겪은 운전자에게 해야 할 일을 차례로 안내하는 웹·Android 앱입니다.</p>
         <dl class="facts"><dt>담당</dt><dd><ul><li>안전 확인·사고 접수 화면 구현</li><li>AI는 개발 도구로 활용</li></ul></dd><dt>성과</dt><dd><ul><li>FORIF 해커톤 1위</li><li>팀이 하루 만에 시안부터 공개까지 진행</li></ul></dd></dl>
       </article>
-      <article class="project" aria-labelledby="p-tving">
+      <article class="project c-tving" aria-labelledby="p-tving">
         <div class="project-head"><h3 id="p-tving">TVING Clone × AIOps</h3><p>2026.08 · AI 클라우드 엔지니어 부트캠프 · 3인</p></div>
         <p class="summary">OTT 운영자가 트래픽 이상 상황을 확인하고 진단·대응할 수 있도록 돕는 AI Agent 프로젝트입니다.</p>
         <dl class="facts"><dt>담당</dt><dd><ul><li>Lambda 도구 8종 설계 (서버·저장소·로그 조회, 콘텐츠 트래픽 진단, 조치 추천 등)</li><li>Bedrock AgentCore 시스템 프롬프트 설계</li><li>AWS 배포와 k6 부하 테스트</li><li>팀원의 SecOps 도구(DoS 탐지·WAF 차단)와 통합</li></ul></dd><dt>성과</dt><dd><ul><li>팀 전체 17종 도구 중 8종을 담당</li><li>반복되던 도구 호출 오류(<code>Unknown tool</code>)를 도구 명세와 함수를 1:1로 맞춰 해결</li></ul></dd></dl>
@@ -195,7 +193,7 @@
             </div>
           </details>
       </article>
-      <article class="project" aria-labelledby="p-hy">
+      <article class="project c-hy" aria-labelledby="p-hy">
         <div class="project-head"><h3 id="p-hy">Hy-Uni</h3><p>2025 2학기 · FORIF</p></div>
         <p class="summary">한양대학교 학생이 정보를 나누고 시간표를 관리할 수 있도록 만든 서비스입니다.</p>
         <dl class="facts"><dt>담당</dt><dd><ul><li>강의 데이터 수집 (요청 구조 분석, 수집 스크립트 작성)</li><li>강의 테이블 스키마 설계와 데이터 적재</li><li>시간표 화면과 서버 기능 구현</li></ul></dd><dt>성과</dt><dd><ul><li>2025 FORIF 해커톤 2위</li></ul></dd></dl>

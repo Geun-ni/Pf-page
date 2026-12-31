@@ -1,11 +1,10 @@
 (() => {
   /* 테마 토글 */
   const sw = document.getElementById('theme-switch');
-  const sys = matchMedia('(prefers-color-scheme: dark)');
   let pref = null;
   try { pref = localStorage.getItem('geun-ni-pf-page-theme'); } catch (e) {}
   function apply() {
-    const dark = (pref ?? (sys.matches ? 'dark' : 'light')) === 'dark';
+    const dark = (pref ?? 'dark') === 'dark';
     if (pref) document.documentElement.dataset.theme = pref;
     sw.setAttribute('aria-checked', String(dark));
   }
@@ -14,7 +13,6 @@
     apply();
     try { localStorage.setItem('geun-ni-pf-page-theme', pref); } catch (e) {}
   });
-  sys.addEventListener('change', apply);
   apply();
 
   /* 이메일: 소스에 주소를 그대로 두지 않고 화면에서 조립 */
@@ -53,22 +51,34 @@
     });
   }
 
-  /* 고양이: 누르면 점프, 눈 색은 지금 읽는 항목의 막대 색을 따름 */
-  const cat = document.querySelector('.cat');
-  cat.addEventListener('click', () => {
-    cat.classList.remove('jump');
-    void cat.offsetWidth;
-    cat.classList.add('jump');
+  /* 블록: 누르면 왼쪽 설명이 바뀌고, 다시 쌓기는 낙하를 재생 */
+  const stack = document.querySelector('.stack');
+  const pick = document.querySelector('.pick');
+  stack.addEventListener('click', (e) => {
+    const a = e.target.closest('.piece a');
+    if (!a || !matchMedia('(min-width: 64rem)').matches) return; // 좁은 화면은 링크로 바로 이동
+    e.preventDefault();
+    stack.querySelector('[aria-current]')?.removeAttribute('aria-current');
+    a.setAttribute('aria-current', 'true');
+    pick.className = 'pick ' + a.parentElement.classList[1];
+    pick.querySelector('.pick-when').textContent = a.querySelector('.when').textContent;
+    pick.querySelector('.pick-name').textContent = a.querySelector('strong').textContent;
+    pick.querySelector('.pick-desc').textContent = a.querySelector('.desc').textContent;
+    pick.querySelector('.pick-link').setAttribute('href', a.getAttribute('href'));
   });
+  document.querySelector('.replay').addEventListener('click', () => {
+    for (const p of stack.children) p.style.animationName = 'none';
+    void stack.offsetWidth;
+    for (const p of stack.children) p.style.animationName = '';
+  });
+
   const tabs = [...document.querySelectorAll('.nav a[href^="#"]')];
   const sections = tabs.map((a) => document.querySelector(a.getAttribute('href')));
-  const eyes = ['--work', '--project', '--school', '--school'];
   function sync() {
     let now = -1;
     sections.forEach((s, i) => { if (s.getBoundingClientRect().top < innerHeight * .4) now = i; });
     if (scrollY + innerHeight >= document.documentElement.scrollHeight - 2) now = sections.length - 1;
     tabs.forEach((a, i) => (i === now ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
-    cat.style.setProperty('--eye', `var(${now < 0 ? '--project' : eyes[now]})`);
   }
   addEventListener('scroll', sync, { passive: true });
   addEventListener('resize', sync);

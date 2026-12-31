@@ -30,12 +30,12 @@ GitHub Pages(https://geun-ni.github.io/Pf-page/)로 공개합니다. 독자는 �
 - 다크 모드 전환, 프롬프트 복사 버튼
 - 프롬프트와 이메일을 제외한 텍스트 선택 제한
 - `noai, noimageai` 메타 태그
-- 서체는 Pretendard
+- 본문 서체는 Pretendard, 제목 서체는 Black Han Sans(Pretendard 필수 아님, 사용자 확인)
 
 ## Brand Commitments
 
 - 이름: 이정근(Geuni)
-- 시각 요소(고양이, 가로 연표, 색, 각진 카드)의 유지 여부: 미결정
+- 첫 화면은 이력이 블록으로 쌓이는 방식(사용자 선택). 고양이와 가로 연표는 유지하지 않음
 
 ## Evidence on Hand
 
