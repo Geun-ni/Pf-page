@@ -10,7 +10,7 @@
   <script>try{var p=localStorage.getItem('geun-ni-pf-page-theme');if(p)document.documentElement.dataset.theme=p}catch(e){}</script>
   <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap">
-  <link rel="stylesheet" href="style.css?v=33">
+  <link rel="stylesheet" href="style.css?v=34">
   <script src="theme.js?v=11" defer></script>
 </head>
 <body>
@@ -31,6 +31,13 @@
 <main id="main" tabindex="-1">
     <section class="cover" aria-labelledby="intro">
       <div class="pitch">
+        <button class="cat" type="button" aria-label="고양이 점프시키기">
+          <svg viewBox="0 0 100 80" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" d="M14 70C0 66 2 44 8 34"/>
+            <path fill="currentColor" d="M12 76C2 60 8 40 24 38c8-1 14 2 20 2V14l12 11h12L80 14v30c0 8-4 12-10 14l4 18H62l-4-14H38l-2 14z"/>
+            <g class="eyes"><circle cx="57" cy="38" r="3.5"/><circle cx="71" cy="38" r="3.5"/></g>
+          </svg>
+        </button>
         <h1 id="intro">현업을 이해하고,<br><em>AI로 문제를<br>푸는 사람.</em></h1>
         <p class="lead">약 4년간의 실무 경험을 바탕으로, AI와 함께 업무의 문제를 해결합니다.</p>
         <p class="actions"><a class="cta" href="#projects">프로젝트 살펴보기 <span aria-hidden="true">↓</span></a><button class="replay" type="button">다시 쌓기</button></p>
@@ -41,14 +48,6 @@
           <a class="pick-link" href="#p-bid">자세히 보기 <span aria-hidden="true">↓</span></a>
         </div>
       </div>
-      <div class="board">
-        <button class="cat" type="button" aria-label="고양이 점프시키기">
-          <svg viewBox="0 0 100 80" aria-hidden="true">
-            <path fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" d="M14 70C0 66 2 44 8 34"/>
-            <path fill="currentColor" d="M12 76C2 60 8 40 24 38c8-1 14 2 20 2V14l12 11h12L80 14v30c0 8-4 12-10 14l4 18H62l-4-14H38l-2 14z"/>
-            <g class="eyes"><circle cx="57" cy="38" r="3.5"/><circle cx="71" cy="38" r="3.5"/></g>
-          </svg>
-        </button>
       <div class="well">
         <ol class="stack" aria-label="2020년부터 2026년까지의 이력, 오래된 순. 블록 크기는 기간과 비례하지 않습니다.">
           <li class="piece c-work" style="--i:0;left:0%;bottom:0%;width:100%;height:25%"><a href="#career">
@@ -65,7 +64,7 @@
             <span class="label" style="left:0.00%;top:50.00%;height:50.00%"><strong>시나브로 팀장</strong><span><span class="when">2026.02</span> · <span class="desc">총괄, 기업 협찬 제안서</span></span></span></a></li>
           <li class="piece c-tving" style="--i:4;left:0%;bottom:50%;width:75%;height:25%"><a href="#p-tving">
             <svg viewBox="0 0 600 168" preserveAspectRatio="none" aria-hidden="true"><path class="fill" d="M0 84h100v84h-100zM100 84h100v84h-100zM200 84h100v84h-100zM300 84h100v84h-100zM400 84h100v84h-100zM500 84h100v84h-100zM0 0h100v84h-100z"/><path class="edge" d="M0 168h100M0 84v84M100 84h100M100 168h100M200 84h100M200 168h100M300 84h100M300 168h100M400 84h100M400 168h100M500 84h100M500 168h100M600 84v84M0 0h100M0 0v84M100 0v84"/></svg>
-            <span class="label" style="left:0.00%;top:50.00%;height:50.00%"><strong>TVING AIOps</strong><span><span class="when">2026.08</span> · <span class="desc">AWS 배포와 진단 도구</span></span></span></a></li>
+            <span class="label" style="left:0.00%;top:50.00%;height:50.00%"><strong>TVING Clone</strong><span><span class="when">2026.08</span> · <span class="desc">AWS 배포 · k6 부하 테스트</span></span></span></a></li>
           <li class="piece c-bid" style="--i:5;left:12.5%;bottom:62.5%;width:87.5%;height:25%"><a href="#p-bid" aria-current="true">
             <svg viewBox="0 0 700 168" preserveAspectRatio="none" aria-hidden="true"><path class="fill" d="M0 84h100v84h-100zM100 84h100v84h-100zM200 84h100v84h-100zM300 84h100v84h-100zM400 84h100v84h-100zM500 84h100v84h-100zM600 84h100v84h-100zM500 0h100v84h-100zM600 0h100v84h-100z"/><path class="edge" d="M0 84h100M0 168h100M0 84v84M100 84h100M100 168h100M200 84h100M200 168h100M300 84h100M300 168h100M400 84h100M400 168h100M500 168h100M600 168h100M700 84v84M500 0h100M500 0v84M600 0h100M700 0v84"/></svg>
             <span class="label" style="left:0.00%;top:50.00%;height:50.00%"><strong>Bidmate_AI</strong><span><span class="when">2026.11</span> · <span class="desc">957건 중 저장 값 오류 1건 특정</span></span></span></a></li>
@@ -76,7 +75,6 @@
             <svg viewBox="0 0 600 168" preserveAspectRatio="none" aria-hidden="true"><path class="fill" d="M200 84h100v84h-100zM300 84h100v84h-100zM0 0h100v84h-100zM100 0h100v84h-100zM200 0h100v84h-100zM300 0h100v84h-100zM400 0h100v84h-100zM500 0h100v84h-100z"/><path class="edge" d="M200 168h100M200 84v84M300 168h100M400 84v84M0 0h100M0 84h100M0 0v84M100 0h100M100 84h100M200 0h100M300 0h100M400 0h100M400 84h100M500 0h100M500 84h100M600 0v84"/></svg>
             <span class="label" style="left:0.00%;top:0.00%;height:50.00%"><strong>텍스트마이닝</strong><span><span class="when">2026.12</span> · <span class="desc">SVM·LLM 감정 분류 평가</span></span></span></a></li>
         </ol>
-      </div>
       </div>
     </section>
 
@@ -182,8 +180,8 @@
       </article>
       <article class="project c-tving" aria-labelledby="p-tving">
         <div class="project-head"><h3 id="p-tving">TVING Clone × AIOps</h3><p>2026.08 · AI 클라우드 엔지니어 부트캠프 · 3인</p></div>
-        <p class="summary">OTT 운영자가 트래픽 이상 상황을 확인하고 진단·대응할 수 있도록 돕는 AI Agent 프로젝트입니다.</p>
-        <dl class="facts"><dt>담당</dt><dd><ul><li>Lambda 도구 8종 설계 (서버·저장소·로그 조회, 콘텐츠 트래픽 진단, 조치 추천 등)</li><li>Bedrock AgentCore 시스템 프롬프트 설계</li><li>AWS 배포와 k6 부하 테스트</li><li>팀원의 SecOps 도구(DoS 탐지·WAF 차단)와 통합</li></ul></dd><dt>성과</dt><dd><ul><li>팀 전체 17종 도구 중 8종을 담당</li><li>반복되던 도구 호출 오류(<code>Unknown tool</code>)를 도구 명세와 함수를 1:1로 맞춰 해결</li></ul></dd></dl>
+        <p class="summary">TVING 클론 서비스를 AWS에 배포하고, 운영자가 트래픽 이상 상황을 진단·대응하도록 돕는 AI Agent를 더한 프로젝트입니다.</p>
+        <dl class="facts"><dt>담당</dt><dd><ul><li>AWS 배포와 k6 부하 테스트</li><li>Lambda 도구 8종 설계 (서버·저장소·로그 조회, 콘텐츠 트래픽 진단, 조치 추천 등)</li><li>Bedrock AgentCore 시스템 프롬프트 설계</li><li>팀원의 SecOps 도구(DoS 탐지·WAF 차단)와 통합</li></ul></dd><dt>성과</dt><dd><ul><li>팀 전체 17종 도구 중 8종을 담당</li><li>반복되던 도구 호출 오류(<code>Unknown tool</code>)를 도구 명세와 함수를 1:1로 맞춰 해결</li></ul></dd></dl>
         <p class="links"><a href="https://github.com/wogho/tving-clone-AIOps">팀 GitHub <span aria-hidden="true">↗</span></a><a href="https://github.com/wogho/tving-clone-AIOps#readme">README <span aria-hidden="true">↗</span></a></p>
         <details class="case">
           <summary><h4>어떤 기술로 구성했을까?</h4></summary>
