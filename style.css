@@ -47,7 +47,7 @@ h1 em { font-style: normal; color: var(--accent); }
 .pick-name { font-size: 1.5rem; font-weight: 900; }
 .well { overflow: hidden; border: solid var(--rule); border-width: 0 4px 4px; padding: 6px 6px 3px; }
 .stack { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column-reverse; gap: 6px; }
-.piece { margin: 0; background: var(--c); animation: drop .42s cubic-bezier(.55,0,.85,.55) backwards; animation-delay: calc(var(--i) * .33s); }
+.piece { margin: 0; background: var(--c); animation: drop .42s cubic-bezier(.55,0,.85,.55) backwards, clear .7s linear forwards; animation-delay: calc(var(--i) * .33s), 5s; }
 .piece a { display: block; min-height: 56px; color: var(--on); text-decoration: none; }
 .piece a:focus-visible { outline-color: var(--ink); }
 .piece svg { display: none; }
@@ -64,6 +64,8 @@ h1 em { font-style: normal; color: var(--accent); }
 .piece.next { order: 1; min-height: 56px; background: none; border: 2px dashed var(--muted); color: var(--muted); animation-name: appear; }
 @keyframes appear { from { opacity: 0; } }
 .perch { order: 2; display: flex; justify-content: flex-end; margin: 0 1.5rem -8px 0; }
+/* 다 쌓이면 번쩍이고 사라진다. 다시 쌓기로 되돌림 */
+@keyframes clear { 20%, 60% { filter: brightness(2.2); } 40% { filter: none; } 100% { filter: brightness(2.2); opacity: 0; visibility: hidden; } }
 @keyframes drop { from { transform: translateY(-110vh); } }
 @media (max-width: 63.99rem) { .pick { display: none; } }
 @media (min-width: 64rem) {
