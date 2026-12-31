@@ -122,9 +122,6 @@ li::marker { color: var(--link); }
 .facts dt { font-weight: 800; }
 .facts dd { margin: 0; }
 .facts ul { margin: 0; }
-.shot { margin: .5rem 0 1rem; max-width: 30rem; }
-.shot img { display: block; width: 100%; height: auto; border: 2px solid var(--rule); }
-.shot figcaption { color: var(--muted); font-size: .9rem; }
 .term { display: block; font-weight: 400; font-size: .9rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 .sub-role { margin-top: 1.5rem; }
 .links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-block: .5rem; font-weight: 700; }
